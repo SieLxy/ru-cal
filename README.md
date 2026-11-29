@@ -2,6 +2,8 @@
 
 Research code for *Whole-Plate Correctness Calibration for Candidate Rescoring in Two-Stage License Plate Recognition*. RU-Cal fuses logistic-regression scores from detection and recognition features to estimate the probability of correct localization and exact whole-plate transcription.
 
+**Paper authors:** Ying Chen, Shiyi Tan, Zexin Zheng, Jialing Huang, Sheng Huang.
+
 ## Recompute the LSV-LP results
 
 Run from the repository root with Python 3.12.
