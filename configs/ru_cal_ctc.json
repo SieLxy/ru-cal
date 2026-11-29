@@ -1,0 +1,89 @@
+{
+ "method": "RU-Cal (stack late fusion), frozen 2026-11-26",
+ "features": [
+  "conf",
+  "logconf",
+  "seq",
+  "minp",
+  "lenp",
+  "kpconf",
+  "logh",
+  "aspect",
+  "legal"
+ ],
+ "det_features": [
+  0,
+  1,
+  5,
+  6,
+  7
+ ],
+ "rec_features": [
+  2,
+  3,
+  4,
+  8
+ ],
+ "det_expert": {
+  "mean": [
+   0.6496829153094609,
+   -0.7301817857008883,
+   0.9864642455654941,
+   3.889554642377431,
+   2.64159438651022
+  ],
+  "scale": [
+   0.2802968003497946,
+   1.08375562824742,
+   0.07711560594740761,
+   0.5778627058303344,
+   0.46844659599950433
+  ],
+  "coef": [
+   1.1496702828900052,
+   0.5042204572983444,
+   0.9224297854490247,
+   0.651411781845597,
+   -0.06776024273657553
+  ],
+  "intercept": 2.2724629937401737
+ },
+ "rec_expert": {
+  "mean": [
+   -0.4704068359443584,
+   0.9010093078891713,
+   1.0,
+   0.944092301118154
+  ],
+  "scale": [
+   1.3571163678865183,
+   0.1980221821288962,
+   1.0,
+   0.22974339617839476
+  ],
+  "coef": [
+   3.1413725501465097,
+   0.8926494524388348,
+   0.0,
+   0.8071540386167161
+  ],
+  "intercept": 1.1179009695329418
+ },
+ "stack": {
+  "coef": [
+   0.8380393422453063,
+   0.7540212674121012
+  ],
+  "intercept": -0.9664290581516649
+ },
+ "threshold": 0.5243040585226857,
+ "detector": "runs/det/det_main/weights/best.pt",
+ "recognizer": "outputs/rec/ctc/ctc_strong/best.pt",
+ "candidate_conf": 0.01,
+ "candidate_nms_iou": 0.7,
+ "max_det": 50,
+ "imgsz": 640,
+ "n_dev_candidates": 14041,
+ "note": "features: conf, log conf, seq log-prob (+ length head), min char prob, length-head prob, mean keypoint conf, log box height, box aspect, mainland format flag; valid only for this detector + recognizer pair",
+ "check_max_abs_diff_vs_sklearn": 0.0
+}

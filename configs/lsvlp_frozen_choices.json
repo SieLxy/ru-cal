@@ -1,0 +1,70 @@
+{
+  "recs": {
+    "struct": {
+      "det_fixed": {
+        "thr": 0.3,
+        "param": null
+      },
+      "det_opt": {
+        "thr": 0.2942592203617096,
+        "param": null
+      },
+      "clpr_opt": {
+        "thr": 0.2133675905705168,
+        "param": null
+      },
+      "wsum_opt": {
+        "thr": 0.5204676481025879,
+        "param": 0.3
+      },
+      "joint_lr": {
+        "thr": 0.47215547355554377,
+        "param": null
+      },
+      "factored": {
+        "thr": 0.38427558654701816,
+        "param": null
+      },
+      "stack": {
+        "thr": 0.4705329110481143,
+        "param": null
+      }
+    },
+    "ctc": {
+      "det_fixed": {
+        "thr": 0.3,
+        "param": null
+      },
+      "det_opt": {
+        "thr": 0.2942592203617096,
+        "param": null
+      },
+      "clpr_opt": {
+        "thr": 0.21893973367045305,
+        "param": null
+      },
+      "wsum_opt": {
+        "thr": 0.522396839621454,
+        "param": 0.5
+      },
+      "joint_lr": {
+        "thr": 0.5228370037643665,
+        "param": null
+      },
+      "factored": {
+        "thr": 0.38553536189835647,
+        "param": null
+      },
+      "stack": {
+        "thr": 0.5243040585226857,
+        "param": null
+      }
+    }
+  },
+  "weight_sha256": {
+    "det": "fb81ee5d39af9ac3108cf33eebb13ad7f78de58ac167f62b317e4e10899b83ba",
+    "struct": "35ffa4449875045008e6053a004edfafd940bc3c9a92431332814952dcada73e",
+    "ctc": "319e57ef9fe1688ac867ad210abef235fb24ce1c88619588c0778fbfb69e3fda"
+  },
+  "development_cache_sha256": "f17998dfad1794f3e94daaec8fb07c1acab5471755698b667b34b78213cc1a4b"
+}

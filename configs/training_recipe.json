@@ -1,0 +1,51 @@
+{
+  "struct": {
+    "model": "struct",
+    "epochs": 20,
+    "bs": 128,
+    "lr": 0.002,
+    "balance": 1,
+    "balance_pow": 0.0,
+    "seed": 0,
+    "clean": 1,
+    "aug": "strong",
+    "dev_degrade": 1,
+    "val_limit": 5000,
+    "workers": 4
+  },
+  "ctc": {
+    "model": "ctc",
+    "epochs": 20,
+    "bs": 128,
+    "lr": 0.002,
+    "balance": 1,
+    "balance_pow": 0.0,
+    "seed": 0,
+    "clean": 1,
+    "aug": "strong",
+    "dev_degrade": 1,
+    "val_limit": 5000,
+    "workers": 4
+  },
+  "detector": {
+    "model": "yolo11n-pose.pt",
+    "epochs": 20,
+    "batch": 24,
+    "imgsz": 640,
+    "seed": 0,
+    "workers": 8,
+    "lr0": 0.01,
+    "warmup_epochs": 3.0,
+    "optimizer": "auto"
+  },
+  "candidate_pool": {
+    "imgsz": 640,
+    "candidate_conf": 0.01,
+    "nms_iou": 0.7,
+    "max_det": 50,
+    "crop_width": 192,
+    "crop_height": 64,
+    "rectification_margin": 0.08,
+    "matching_iou_strictly_greater_than": 0.6
+  }
+}

@@ -45,4 +45,3 @@ The evaluation uses logits and thresholds exported from the original development
 - `lpr/` contains the recognition models and shared inference code. Preparation and training CLI entry points are in `scripts/prepare_*.py`, `scripts/train_det.py` and `scripts/train_rec.py`. The recorded training options are in `configs/training_recipe.json`.
 
 The recognizer training sources are [CCPD](https://github.com/detectRecog/CCPD), [CRPD](https://github.com/yxgong0/CRPD) and [CBLPRD-330k](https://github.com/SunlifeV/CBLPRD-330k). [CLPD](https://github.com/wangpengnorman/CLPD_dataset) is an external benchmark. Obtain each dataset from its original release under its applicable terms. Retraining on those datasets does not guarantee byte-identical checkpoints.
-
